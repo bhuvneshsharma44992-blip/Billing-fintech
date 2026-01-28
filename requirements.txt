@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+pandas
+numpy
+plotly
+sqlalchemy
+jupyter
+fpdf2

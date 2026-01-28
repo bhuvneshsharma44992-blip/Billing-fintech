@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.DS_Store
+.streamlit/
+*.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
